@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Spotify - Your Favourite Music Is Here</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome -->
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    >
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <ul>
+            <li class="brand">
+                <img src="logo.png" alt="Spotify Logo">
+                Spotify
+            </li>
+
+            <li>Home</li>
+            <li>About</li>
+        </ul>
+    </nav>
+
+
+    <!-- Main Container -->
+    <div class="container">
+
+        <div class="songList">
+
+            <h1>Best of NCS - No Copyright Sounds</h1>
+
+            <div class="songItemContainer">
+
+                <!-- Song 1 -->
+                <div class="songItem">
+                    <img src="" alt="Song Cover">
+
+                    <span class="songName"></span>
+
+                    <span class="songlistplay">
+                        <span class="timestamp">
+                            03:30
+                            <i
+                                id="0"
+                                class="far fa-circle-play songItemPlay"
+                            ></i>
+                        </span>
+                    </span>
+                </div>
+
+
+                <!-- Song 2 -->
+                <div class="songItem">
+                    <img src="" alt="Song Cover">
+
+                    <span class="songName"></span>
+
+                    <span class="songlistplay">
+                        <span class="timestamp">
+                            04:00
+                            <i
+                                id="1"
+                                class="far fa-circle-play songItemPlay"
+                            ></i>
+                        </span>
+                    </span>
+                </div>
+
+
+                <!-- Song 3 -->
+                <div class="songItem">
+                    <img src="" alt="Song Cover">
+
+                    <span class="songName"></span>
+
+                    <span class="songlistplay">
+                        <span class="timestamp">
+                            04:00
+                            <i
+                                id="2"
+                                class="far fa-circle-play songItemPlay"
+                            ></i>
+                        </span>
+                    </span>
+                </div>
+
+
+                <!-- Song 4 -->
+                <div class="songItem">
+                    <img src="" alt="Song Cover">
+
+                    <span class="songName"></span>
+
+                    <span class="songlistplay">
+                        <span class="timestamp">
+                            04:00
+                            <i
+                                id="3"
+                                class="far fa-circle-play songItemPlay"
+                            ></i>
+                        </span>
+                    </span>
+                </div>
+
+
+                <!-- Song 5 -->
+                <div class="songItem">
+                    <img src="" alt="Song Cover">
+
+                    <span class="songName"></span>
+
+                    <span class="songlistplay">
+                        <span class="timestamp">
+                            04:00
+                            <i
+                                id="4"
+                                class="far fa-circle-play songItemPlay"
+                            ></i>
+                        </span>
+                    </span>
+                </div>
+
+
+                <!-- Song 6 -->
+                <div class="songItem">
+                    <img src="" alt="Song Cover">
+
+                    <span class="songName"></span>
+
+                    <span class="songlistplay">
+                        <span class="timestamp">
+                            04:00
+                            <i
+                                id="5"
+                                class="far fa-circle-play songItemPlay"
+                            ></i>
+                        </span>
+                    </span>
+                </div>
+
+
+                <!-- Song 7 -->
+                <div class="songItem">
+                    <img src="" alt="Song Cover">
+
+                    <span class="songName"></span>
+
+                    <span class="songlistplay">
+                        <span class="timestamp">
+                            04:00
+                            <i
+                                id="6"
+                                class="far fa-circle-play songItemPlay"
+                            ></i>
+                        </span>
+                    </span>
+                </div>
+
+
+                <!-- Song 8 -->
+                <div class="songItem">
+                    <img src="" alt="Song Cover">
+
+                    <span class="songName"></span>
+
+                    <span class="songlistplay">
+                        <span class="timestamp">
+                            04:00
+                            <i
+                                id="7"
+                                class="far fa-circle-play songItemPlay"
+                            ></i>
+                        </span>
+                    </span>
+                </div>
+
+
+                <!-- Song 9 -->
+                <div class="songItem">
+                    <img src="" alt="Song Cover">
+
+                    <span class="songName"></span>
+
+                    <span class="songlistplay">
+                        <span class="timestamp">
+                            04:00
+                            <i
+                                id="8"
+                                class="far fa-circle-play songItemPlay"
+                            ></i>
+                        </span>
+                    </span>
+                </div>
+
+
+                <!-- Song 10 -->
+                <div class="songItem">
+                    <img src="" alt="Song Cover">
+
+                    <span class="songName"></span>
+
+                    <span class="songlistplay">
+                        <span class="timestamp">
+                            04:00
+                            <i
+                                id="9"
+                                class="far fa-circle-play songItemPlay"
+                            ></i>
+                        </span>
+                    </span>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="songBanner"></div>
+
+    </div>
+
+
+    <!-- Bottom Music Player -->
+    <div class="bottom">
+
+        <input
+            type="range"
+            id="myProgressBar"
+            min="0"
+            max="100"
+            value="0"
+        >
+
+        <div class="icons">
+
+            <i
+                class="fas fa-3x fa-backward-step"
+                id="previous"
+            ></i>
+
+            <i
+                class="fas fa-3x fa-circle-play"
+                id="masterPlay"
+            ></i>
+
+            <i
+                class="fas fa-3x fa-forward-step"
+                id="next"
+            ></i>
+
+        </div>
+
+
+        <div class="songInfo">
+
+            <img
+                src="playing.gif"
+                width="42px"
+                alt="Playing"
+                id="gif"
+            >
+
+            <span id="masterSongName">
+                Warriyo - Mortals [NCS Release]
+            </span>
+
+        </div>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
